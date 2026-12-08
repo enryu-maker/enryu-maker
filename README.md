@@ -98,8 +98,8 @@ I’m a **startup-focused software engineer & founder** from India 🇮🇳, bui
 
 ## 📫 Let’s Build Something
 
-- 📧 Email: **akif.nerdtech@gmail.com**
-- 🌐 Portfolio: **https://nerdtech.in**
+- 📧 Email: **akif@nerdtech.in**
+- 🌐 Portfolio: **https://www.nerdtechsoftwares.com**
 - 💼 LinkedIn: **Akif Khan**
 
 ---
